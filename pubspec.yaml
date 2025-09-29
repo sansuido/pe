@@ -1,0 +1,12 @@
+name: pe
+description: Read and write PE format files.
+version: 0.1.0
+repository: https://github.com/sansuido/pe
+
+environment:
+  sdk: ^3.9.3
+
+dependencies:
+
+dev_dependencies:
+  halildurmus_lints: ^1.0.1
